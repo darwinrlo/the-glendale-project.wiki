@@ -1,9 +1,13 @@
 * An option is *viable* if its pros outweigh its cons. Of the viable options, we should select the one with the *greatest expected utility*.
   * Corollary: The mere presence of downsides of an option does not render it non-viable. For an option to be non-viable, its cons must outweigh its pros.
-  * A *moral value* that cannot be compromised on is an infinite-weighted con. An interesting situation is when not compromising on an uncompromisable moral value would to the compromise of another uncompromisable moral value. Since this is impossible, there is no such thing as an uncompromisable moral value or infinite-weighted con.
+
 
 * Given some set of observations, if there are related things we cannot directly observe, there may exist several possible explanations for the observations.
   * That is, given some observations O[0], O[1], ..., O[n], there may be several explanations E[i] for which P(O[0], O[1], ..., O[n] | E[i]) is significant.
   * Our decisions may take into account several possible explanations simultaneously. Given two explanations that give rise to mutually exclusive decisions, we choose the one with the greatest expected utility.
 
 * Our personal observations and our explanations for these personal observations form a limited reality that is a poor approximation of the entire reality. If we see something that cannot be reconciled in our reality or if our reality has low-probability or low-expected-utility implications, that is a signal to seek additional perspectives and to re-examine our assumptions.
+
+## Appendix: Uncompromisable Moral Values
+
+A *moral value* that cannot be compromised on is an infinite-weighted con. An interesting situation is when not compromising on an uncompromisable moral value would to the compromise of another uncompromisable moral value. Since this is impossible, there is no such thing as an uncompromisable moral value or infinite-weighted con.
