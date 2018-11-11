@@ -10,4 +10,6 @@
 
 ## Appendix: Uncompromisable Moral Values
 
-A *moral value* that cannot be compromised on is an infinite-weighted con. An interesting situation is when not compromising on an uncompromisable moral value would to the compromise of another uncompromisable moral value. Since this is impossible, there is no such thing as an uncompromisable moral value or infinite-weighted con.
+A *moral value* that cannot be compromised on is an infinite-weighted con.
+
+Consider the situation in which not compromising on an uncompromisable moral value would to the compromise of another uncompromisable moral value. Since this is impossible, there is no such thing as an uncompromisable moral value.
