@@ -8,6 +8,12 @@
 * **Personal Reality Is Limited.** Our personal observations and our explanations for these personal observations form a limited reality that is a poor approximation of the actual reality. If we see something that cannot be reconciled in our reality or if our reality has low-probability or low-expected-utility implications, that is a signal to seek additional perspectives and to re-examine our assumptions.
   * Corollary: If, given our beliefs, we would expect other events to occur with high-probability that do not actually occur, we must weaken these beliefs.
 
+## Appendix: Utility
+
+Consider two outcomes a and b. Utility(a) < Utility(b) iff we would trade a for b.
+
+This applies to sets of outcomes as well. Consider two sets of outcomes A and B. Utility(A) < Utility(B) iff we would trade A for B.
+
 ## Appendix: Uncompromisable Moral Values
 
 A *moral value* that cannot be compromised on can be thought of as an infinite-weighted con.
