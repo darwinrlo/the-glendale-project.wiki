@@ -6,6 +6,7 @@
   * Our decisions may take into account several possible explanations simultaneously. Given two explanations that give rise to mutually exclusive decisions, we choose the one with the greatest expected utility.
 
 * **Personal Reality Is Limited.** Our personal observations and our explanations for these personal observations form a limited reality that is a poor approximation of the entire reality. If we see something that cannot be reconciled in our reality or if our reality has low-probability or low-expected-utility implications, that is a signal to seek additional perspectives and to re-examine our assumptions.
+  * Corollary: If, given our beliefs, we would expect other events to appear with high-probability that actually do not appear, we must weaken weaken these beliefs.
 
 ## Appendix: Uncompromisable Moral Values
 
