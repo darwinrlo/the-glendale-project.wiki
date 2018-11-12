@@ -1,5 +1,5 @@
 * **Greatest Expected Utility**. An option is *viable* if its pros outweigh its cons. Of the viable options, we should select the one with the *greatest expected utility*.
-  * Corollary: The mere presence of downsides of an option does not render it non-viable. For an option to be non-viable, its cons must outweigh its pros.
+  * Corollary: The mere presence of cons does not render an option non-viable. For an option to be non-viable, its cons must outweigh its pros.
 
 
 * **Ambiguous Situation.** Given some set of observations, if there are relevant things we cannot directly observe, there may exist several possible explanations for the observations.
