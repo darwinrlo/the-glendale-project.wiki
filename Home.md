@@ -12,4 +12,4 @@
 
 A *moral value* that cannot be compromised on can be thought of as an infinite-weighted con.
 
-Consider the situation in which not compromising on an uncompromisable moral value would to the compromise of another uncompromisable moral value. Doing nothing is not an option and some compromise is forced. Hence, there is no such thing as a moral value that we cannot compromise on.
+Consider the situation in which not compromising on an uncompromisable moral value would lead to the compromise of another uncompromisable moral value. Doing nothing is not an option and some compromise is forced. Hence, there is no such thing as a moral value that we cannot compromise on.
