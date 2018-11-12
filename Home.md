@@ -2,7 +2,7 @@
   * Corollary: The mere presence of downsides of an option does not render it non-viable. For an option to be non-viable, its cons must outweigh its pros.
 
 
-* Given some set of observations, if there are related things we cannot directly observe, there may exist several possible explanations for the observations.
+* Given some set of observations, if there are relevant things we cannot directly observe, there may exist several possible explanations for the observations.
   * That is, given some observations O[0], O[1], ..., O[n], there may be several explanations E[i] for which P(O[0], O[1], ..., O[n] | E[i]) is significant.
   * Our decisions may take into account several possible explanations simultaneously. Given two explanations that give rise to mutually exclusive decisions, we choose the one with the greatest expected utility.
 
