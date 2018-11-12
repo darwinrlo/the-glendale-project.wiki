@@ -6,7 +6,7 @@
   * Our decisions may take into account several possible explanations simultaneously. Given two explanations that give rise to mutually exclusive decisions, we choose the one with the greatest expected utility.
 
 * **Limitedness of a Single Perspective.** Our personal observations and our explanations for these personal observations form a limited reality that is a poor approximation of the actual reality. If we see something that cannot be reconciled in our reality or if our reality has low-probability or low-expected-utility implications, that is a signal to seek additional perspectives and to re-examine our assumptions.
-  * Corollary: If, given some beliefs, there are events that should occur with high probability, then we must weaken our beliefs if they do not occur.
+  * Corollary: If, given some beliefs, there are events that should occur with high probability, then we must weaken these beliefs if they do not occur.
 
 ## Appendix: Utility
 
