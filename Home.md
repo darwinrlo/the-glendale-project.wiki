@@ -1,1 +1,1 @@
-* [People are consistently inconsistent in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
+* [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
