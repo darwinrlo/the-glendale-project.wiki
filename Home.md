@@ -4,3 +4,4 @@
 
 ## Resources
 * [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
+* [FDA isn't doing enough to prevent medical device hacking, HHS report says (CNN)](https://edition.cnn.com/2018/11/01/health/fda-unprepared-medical-device-hacking/index.html)
