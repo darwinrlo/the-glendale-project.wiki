@@ -6,3 +6,4 @@
 * [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
 * [FDA isn't doing enough to prevent medical device hacking, HHS report says (CNN)](https://edition.cnn.com/2018/11/01/health/fda-unprepared-medical-device-hacking/index.html)
 * [Sexual harassment is constant in clubs and it must stop, students say (The Guardian)](https://www.theguardian.com/education/2013/nov/05/sexual-harassment-clubs-students)
+* [US is optimistic it will prosecute Assange (WSJ)](https://www.wsj.com/articles/u-s-is-optimistic-it-will-prosecute-assange-1542323142)
