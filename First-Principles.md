@@ -18,4 +18,6 @@ This applies to sets of outcomes as well. Consider two sets of outcomes A and B.
 
 A *moral value* that cannot be compromised on can be thought of as an infinite-weighted con.
 
-Consider the situation in which not compromising on an uncompromisable moral value would lead to the compromise of another uncompromisable moral value. Whatever the decision, including the decision to do nothing, some compromise is forced; hence, there is no such thing as a moral value that cannot be compromised.
+Consider the situation in which not compromising on an uncompromisable moral value would lead to the compromise of another uncompromisable moral value. Whatever the decision, including the decision to do nothing, some compromise is forced; hence, in such a situation, there is no such thing as a moral value that cannot be compromised.
+
+Such a situation can be artificially created for most compromisable moral values.
