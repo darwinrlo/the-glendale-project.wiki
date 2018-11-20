@@ -7,3 +7,4 @@
 * [FDA isn't doing enough to prevent medical device hacking, HHS report says (CNN)](https://edition.cnn.com/2018/11/01/health/fda-unprepared-medical-device-hacking/index.html)
 * [Sexual harassment is constant in clubs and it must stop, students say (The Guardian)](https://www.theguardian.com/education/2013/nov/05/sexual-harassment-clubs-students)
 * [US is optimistic it will prosecute Assange (WSJ)](https://www.wsj.com/articles/u-s-is-optimistic-it-will-prosecute-assange-1542323142)
+* [Are women paid less than men for the same work? (The Economist)](https://www.economist.com/graphic-detail/2017/08/01/are-women-paid-less-than-men-for-the-same-work)
