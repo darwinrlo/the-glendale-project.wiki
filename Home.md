@@ -3,7 +3,7 @@
 * Build a small team. Recruit people with different backgrounds and perspectives who can grow together as a team.
 
 ## Principles
-* We can't be everywhere at once. We can't be part of every decision. Ceding control to someone else is pragmatic, even when there are things that are out of view, if there is enough transparency to provide assurance that their incentives are aligned with yours. This means that, unless there is complete transparency, conflicts of interest are not to be tolerated.
+* We can't be everywhere at once. We can't be part of every decision. Ceding control to someone else is pragmatic, even when there are things that are out of view, if there is enough transparency to provide assurance that their incentives are aligned with yours. This means that each conflict of interest can only be tolerated if there is enough transparency to provide adequate assurance.
 
 ## Resources
 * [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
