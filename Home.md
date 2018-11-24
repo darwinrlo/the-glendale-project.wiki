@@ -8,3 +8,5 @@
 * [Sexual harassment is constant in clubs and it must stop, students say (The Guardian)](https://www.theguardian.com/education/2013/nov/05/sexual-harassment-clubs-students)
 * [US is optimistic it will prosecute Assange (WSJ)](https://www.wsj.com/articles/u-s-is-optimistic-it-will-prosecute-assange-1542323142)
 * [Are women paid less than men for the same work? (The Economist)](https://www.economist.com/graphic-detail/2017/08/01/are-women-paid-less-than-men-for-the-same-work)
+* [Against Murderism (Slate Star Codex](http://slatestarcodex.com/2017/06/21/against-murderism/)
+  * [Response to current affairs on against murderism](http://slatestarcodex.com/2018/03/10/response-to-current-affairs-on-against-murderism/)
