@@ -13,3 +13,5 @@
 * [Are women paid less than men for the same work? (The Economist)](https://www.economist.com/graphic-detail/2017/08/01/are-women-paid-less-than-men-for-the-same-work)
 * [Against Murderism (Slate Star Codex](http://slatestarcodex.com/2017/06/21/against-murderism/)
   * [Response to current affairs on against murderism](http://slatestarcodex.com/2018/03/10/response-to-current-affairs-on-against-murderism/)
+* [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
+* [How to Know You Won a Political Debate on the Internet (Scott Adams)](https://blog.dilbert.com/2017/05/15/how-to-know-you-won-a-political-debate-on-the/)
