@@ -16,3 +16,4 @@
 * [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
 * [How to Know You Won a Political Debate on the Internet (Scott Adams)](https://blog.dilbert.com/2017/05/15/how-to-know-you-won-a-political-debate-on-the/)
 * ['97% of climate scientists agree' is 100% wrong](https://www.forbes.com/sites/alexepstein/2015/01/06/97-of-climate-scientists-agree-is-100-wrong/#724744333f9f)
+* [Mainstream media hyperventilates over tear gas under Trump, but largely ignored it during Obama era (Fox News)](https://www.foxnews.com/entertainment/mainstream-media-hyperventilates-over-tear-gas-under-trump-but-largely-ignored-it-during-obama-era)
