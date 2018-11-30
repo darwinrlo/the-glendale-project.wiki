@@ -15,3 +15,4 @@
   * [Response to current affairs on against murderism](http://slatestarcodex.com/2018/03/10/response-to-current-affairs-on-against-murderism/)
 * [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
 * [How to Know You Won a Political Debate on the Internet (Scott Adams)](https://blog.dilbert.com/2017/05/15/how-to-know-you-won-a-political-debate-on-the/)
+* ['97% of climate scientists agree' is 100% wrong](https://www.forbes.com/sites/alexepstein/2015/01/06/97-of-climate-scientists-agree-is-100-wrong/#724744333f9f)
