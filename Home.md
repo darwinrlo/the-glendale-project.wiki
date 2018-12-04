@@ -18,6 +18,7 @@
 * ['97% of climate scientists agree' is 100% wrong](https://www.forbes.com/sites/alexepstein/2015/01/06/97-of-climate-scientists-agree-is-100-wrong/#724744333f9f)
 * [Mainstream media hyperventilates over tear gas under Trump, but largely ignored it during Obama era (Fox News)](https://www.foxnews.com/entertainment/mainstream-media-hyperventilates-over-tear-gas-under-trump-but-largely-ignored-it-during-obama-era)
 * [Best practices: Learning to live with Asperger's (NPR)](https://www.npr.org/2012/02/03/146342668/best-practices-learning-to-live-with-aspergers)
+* [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
