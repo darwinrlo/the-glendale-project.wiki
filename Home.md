@@ -19,6 +19,7 @@
 * [Mainstream media hyperventilates over tear gas under Trump, but largely ignored it during Obama era (Fox News)](https://www.foxnews.com/entertainment/mainstream-media-hyperventilates-over-tear-gas-under-trump-but-largely-ignored-it-during-obama-era)
 * [Best practices: Learning to live with Asperger's (NPR)](https://www.npr.org/2012/02/03/146342668/best-practices-learning-to-live-with-aspergers)
 * [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
+* [One-eyed jack law (National Review)](https://www.nationalreview.com/2018/12/mueller-probe-fisa-warrants-fbi-informants/)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
