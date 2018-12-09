@@ -20,6 +20,8 @@
 * [Best practices: Learning to live with Asperger's (NPR)](https://www.npr.org/2012/02/03/146342668/best-practices-learning-to-live-with-aspergers)
 * [Rationality Checklist (CFAR)](http://www.rationality.org/resources/rationality-checklist)
 * [One-eyed jack law (National Review)](https://www.nationalreview.com/2018/12/mueller-probe-fisa-warrants-fbi-informants/)
+* [Why feedback makes us anxious (Talkspace)](https://www.talkspace.com/blog/2018/11/receiving-feedback-anxiety)
+* [Approaching politics: Calm your mind, then take on the world (Headspace)](https://www.headspace.com/blog/2018/10/16/approaching-politics-calm-your-mind-then-take-on-the-world/)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
