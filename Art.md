@@ -2,3 +2,4 @@
 * [Downeaster Alexa (Billy Joel)](https://www.youtube.com/watch?v=LVlDSzbrH5M)
 * [The Anthem (Good Charlotte)](https://www.youtube.com/watch?v=desJKYvdq9A)
 * [Prayer of the Refugee (Rise Against)](https://www.youtube.com/watch?v=9-SQGOYOjxs)
+* [We Didn't Start the Fire](https://www.youtube.com/watch?v=eFTLKWw542g)
