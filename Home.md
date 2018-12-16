@@ -23,6 +23,7 @@
 * [Why feedback makes us anxious (Talkspace)](https://www.talkspace.com/blog/2018/11/receiving-feedback-anxiety)
 * [Approaching politics: Calm your mind, then take on the world (Headspace)](https://www.headspace.com/blog/2018/10/16/approaching-politics-calm-your-mind-then-take-on-the-world/)
 * [Russell Brand On Loneliness](https://www.youtube.com/watch?v=UoFyg6mb62M)
+* [Checking Robert Mueller (WSJ)](https://outline.com/GL9ZLM)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
