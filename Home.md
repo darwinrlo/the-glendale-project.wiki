@@ -24,6 +24,7 @@
 * [Approaching politics: Calm your mind, then take on the world (Headspace)](https://www.headspace.com/blog/2018/10/16/approaching-politics-calm-your-mind-then-take-on-the-world/)
 * [Russell Brand On Loneliness](https://www.youtube.com/watch?v=UoFyg6mb62M)
 * [Checking Robert Mueller (WSJ)](https://outline.com/GL9ZLM)
+* [Roger Stone passes lie detector test](https://wsvn.com/news/special-reports/exclusive-video-former-trump-campaign-adviser-roger-stone-passes-lie-detector-test-on-russia-probe/)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
