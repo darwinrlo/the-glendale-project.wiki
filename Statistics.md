@@ -1,0 +1,1 @@
+* The **z-score** of a value is the number of standard deviations it is away from the mean.
