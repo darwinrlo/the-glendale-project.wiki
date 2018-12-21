@@ -28,6 +28,7 @@
 * [People with extreme political views 'cannot tell when they're wrong,' study says (The Independent)](https://www.independent.co.uk/news/science/radical-politics-extreme-left-right-wing-neuroscience-university-college-london-study-a8687186.html?fbclid=IwAR2q3ZUuKoudsVmLJX5wB7ve7d5XtNFzinDYtaeCr5QtpEDPoL5UpKVjXDo)
 * [As Facebook raised a privacy wall, it carved an opening for tech giants (NYT)](https://www.nytimes.com/2018/12/18/technology/facebook-privacy.html)
 * [The Russia Investigations: A Case Still Unproven (NPR)](https://www.npr.org/2018/12/15/676765398/the-russia-investigations-a-case-still-unproven)
+* [This is why Obamacare doesn't work (PragerU)](https://www.facebook.com/prageru/videos/2295450274062989)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
