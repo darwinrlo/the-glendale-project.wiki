@@ -29,6 +29,7 @@
 * [As Facebook raised a privacy wall, it carved an opening for tech giants (NYT)](https://www.nytimes.com/2018/12/18/technology/facebook-privacy.html)
 * [The Russia Investigations: A Case Still Unproven (NPR)](https://www.npr.org/2018/12/15/676765398/the-russia-investigations-a-case-still-unproven)
 * [This is why Obamacare doesn't work (PragerU)](https://www.facebook.com/prageru/videos/2295450274062989)
+* [So now the Democrats are hawks? (Power Line Blog)](https://www.powerlineblog.com/archives/2018/12/so-now-the-democrats-are-hawks.php)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
