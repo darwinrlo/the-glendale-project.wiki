@@ -34,3 +34,4 @@
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
 * [Center for Applied Rationality](http://www.rationality.org/)
+* [Copenhagen Consensus Center](https://www.copenhagenconsensus.com/)
