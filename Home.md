@@ -35,3 +35,9 @@
 * [Effective Altruism](https://www.effectivealtruism.org/)
 * [Center for Applied Rationality](http://www.rationality.org/)
 * [Copenhagen Consensus Center](https://www.copenhagenconsensus.com/)
+* [American Enterprise Institute](http://www.aei.org/)
+* [The Heritage Foundation](https://www.heritage.org/)
+
+## Publications
+* [PJ Media](https://pjmedia.com/)
+* [Power Line](https://www.powerlineblog.com/)
