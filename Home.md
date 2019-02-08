@@ -41,3 +41,4 @@
 ## Publications
 * [PJ Media](https://pjmedia.com/)
 * [Power Line](https://www.powerlineblog.com/)
+* [The American Spectator](https://spectator.org/)
