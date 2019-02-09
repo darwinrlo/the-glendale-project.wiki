@@ -1,0 +1,1 @@
+* There is significant information asymmetry in the world. Those with more information can manipulate those whose decison-making strategy is Occam's Razor.
