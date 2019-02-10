@@ -6,6 +6,8 @@
 
 * Points are awarded for adding an explanation.
 
+* Points are awarded for pointing out unnecessary precision or not enough precision.
+
 * Some sort of incentive to acknowledge being wrong
 
 * A player can challenge the accuracy of each statement. A point is awarded for each inaccuracy.
@@ -17,3 +19,5 @@
 * Proposals can be evaluated using this game. A point is awarded for adding an upside; a point is awarded for adding a downside. 
 
 * This is a game *I* would want to play, that I wish already existed.
+
+* Really think about when points are deducted. Make sure the behavior is something we actually want to disincentivize.
