@@ -8,7 +8,7 @@ Articles
 * [Airbnb: The growth story you didn't know](https://growthhackers.com/growth-studies/airbnb)
 * [Email from the Stanford GSB Dean after I decided to start Thumbtack instead](https://medium.com/@swaaanson/email-from-the-stanford-gsb-dean-after-i-decided-to-start-thumbtack-instead-4478e57e9771)
 * [Subject: Airbnb](http://www.paulgraham.com/airbnb.html)
-* [Manage your energy, not your time (Scott Adams)](https://blog.whenhub.com/posts/scheduling-your-energy-not-your-time/)
+* [Scheduling your energy, not your time (Scott Adams)](https://blog.whenhub.com/posts/scheduling-your-energy-not-your-time/)
 
 Concepts
 * Network effect
