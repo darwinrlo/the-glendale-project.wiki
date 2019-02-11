@@ -5,3 +5,4 @@
 * [Prayer of the Refugee (Rise Against)](https://www.youtube.com/watch?v=9-SQGOYOjxs)
 * [We Didn't Start the Fire (Billy Joel)](https://www.youtube.com/watch?v=eFTLKWw542g)
 * [Independent Woman (Destiny's Child)](https://www.youtube.com/watch?v=0lPQZni7I18)
+* [This is America (Childish Gambino)](https://www.youtube.com/watch?v=VYOjWnS4cMY)
