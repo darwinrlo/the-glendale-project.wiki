@@ -31,6 +31,7 @@
 * [This is why Obamacare doesn't work (PragerU)](https://www.facebook.com/prageru/videos/2295450274062989)
 * [So now the Democrats are hawks? (Power Line Blog)](https://www.powerlineblog.com/archives/2018/12/so-now-the-democrats-are-hawks.php)
 * [Nordic model (Wikipedia)](https://en.wikipedia.org/wiki/Nordic_model)
+* [The PhD Grind](http://www.pgbovine.net/PhD-memoir/pguo-PhD-grind.pdf)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
