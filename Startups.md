@@ -3,3 +3,4 @@
 * [What Microsoft is this the Altair Basic of?](http://www.paulgraham.com/altair.html)
 * [Startups in 13 sentences](http://www.paulgraham.com/13sentences.html)
 * [How to make wealth](http://paulgraham.com/wealth.html)
+* [Do things that don't scale](http://paulgraham.com/ds.html)
