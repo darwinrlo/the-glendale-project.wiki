@@ -9,6 +9,7 @@ Articles
 * [Email from the Stanford GSB Dean after I decided to start Thumbtack instead](https://medium.com/@swaaanson/email-from-the-stanford-gsb-dean-after-i-decided-to-start-thumbtack-instead-4478e57e9771)
 * [Subject: Airbnb](http://www.paulgraham.com/airbnb.html)
 * [Scheduling your energy, not your time (Scott Adams)](https://blog.whenhub.com/posts/scheduling-your-energy-not-your-time/)
+* [Why should I start a startup? (Michael Siebel)](https://blog.ycombinator.com/why-should-i-start-a-startup/)
 
 Concepts
 * Network effect
