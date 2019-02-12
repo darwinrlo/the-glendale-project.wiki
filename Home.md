@@ -33,6 +33,7 @@
 * [Nordic model (Wikipedia)](https://en.wikipedia.org/wiki/Nordic_model)
 * [The PhD Grind](http://www.pgbovine.net/PhD-memoir/pguo-PhD-grind.pdf)
 * [How many Americans travel to Canada for healthcare and vice versa? (Quora)](https://www.quora.com/How-many-Americans-travel-to-Canada-for-healthcare-and-vice-versa)
+* [The silly stereotypes that elite-college students have about other campuses (The Atlantic)](https://www.theatlantic.com/education/archive/2019/02/harvard-stanford-stereotypes-elite-colleges/581998/) (important for the implicit dynamics)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
