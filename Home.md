@@ -32,6 +32,7 @@
 * [So now the Democrats are hawks? (Power Line Blog)](https://www.powerlineblog.com/archives/2018/12/so-now-the-democrats-are-hawks.php)
 * [Nordic model (Wikipedia)](https://en.wikipedia.org/wiki/Nordic_model)
 * [The PhD Grind](http://www.pgbovine.net/PhD-memoir/pguo-PhD-grind.pdf)
+* [How many Americans travel to Canada for healthcare and vice versa? (Quora)](https://www.quora.com/How-many-Americans-travel-to-Canada-for-healthcare-and-vice-versa)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
