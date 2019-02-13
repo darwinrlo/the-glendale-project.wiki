@@ -39,6 +39,7 @@
 * [The silly stereotypes that elite-college students have about other campuses (The Atlantic)](https://www.theatlantic.com/education/archive/2019/02/harvard-stanford-stereotypes-elite-colleges/581998/) (important for the implicit dynamics)
 * [Red Team: How to Succeed By Thinking Like the Enemy (Micah Zenko)](https://www.amazon.com/Red-Team-Succeed-Thinking-Enemy-ebook/dp/B012271LJM)
 * [Team of Teams: New Rules of Engagement for a Complex World (Stanley McChrystal)](https://www.amazon.com/Team-Teams-Rules-Engagement-Complex-ebook/dp/B00KWG9OF4)
+* [Standards of Evidence](https://www.facebook.com/therealcrediblehulk/posts/2377114735653164)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
