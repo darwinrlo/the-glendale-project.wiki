@@ -5,6 +5,9 @@
 ## Principles
 * We can't be everywhere at once. We can't be part of every decision. Ceding control to someone else is pragmatic, even when there are things that are out of view, if there is enough transparency to provide assurance that their incentives are aligned with yours. This means that each conflict of interest can only be tolerated if it is matched with an adequate amount of transparency.
 
+## Events
+* Charlottesville Rally
+
 ## Resources
 * [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
 * [FDA isn't doing enough to prevent medical device hacking, HHS report says (CNN)](https://edition.cnn.com/2018/11/01/health/fda-unprepared-medical-device-hacking/index.html)
