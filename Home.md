@@ -7,6 +7,7 @@
 
 ## Events
 * Charlottesville Rally
+* Kaepernick's protest of the anthem [NFL](http://www.nfl.com/news/story/0ap3000000691077/article/colin-kaepernick-explains-why-he-sat-during-national-anthem)
 
 ## Resources
 * [People are "consistently inconsistent" in how they reason about controversial scientific topics (British Psychological Society)](https://digest.bps.org.uk/2018/11/13/people-are-consistently-inconsistent-in-how-they-reason-about-controversial-scientific-topics/)
