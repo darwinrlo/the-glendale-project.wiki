@@ -42,6 +42,7 @@
 * [Team of Teams: New Rules of Engagement for a Complex World (Stanley McChrystal)](https://www.amazon.com/Team-Teams-Rules-Engagement-Complex-ebook/dp/B00KWG9OF4)
 * [Standards of Evidence](https://www.facebook.com/therealcrediblehulk/posts/2377114735653164) -- move to art
 * [Sugar: The Bitter Truth](https://www.youtube.com/watch?v=dBnniua6-oM)
+* [Fat Chance: Fructose 2.0](https://www.youtube.com/watch?v=ceFyF9px20Y)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
