@@ -4,6 +4,7 @@
 
 ## Principles
 * We can't be everywhere at once. We can't be part of every decision. Ceding control to someone else is pragmatic, even when there are things that are out of view, if there is enough transparency to provide assurance that their incentives are aligned with yours. This means that each conflict of interest can only be tolerated if it is matched with an adequate amount of transparency.
+  * Journalists and whistleblowers are crucial.
 
 ## Events
 * Charlottesville Rally
