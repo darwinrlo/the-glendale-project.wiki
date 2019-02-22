@@ -44,6 +44,7 @@
 * [Standards of Evidence](https://www.facebook.com/therealcrediblehulk/posts/2377114735653164) -- move to art
 * [Sugar: The Bitter Truth](https://www.youtube.com/watch?v=dBnniua6-oM)
 * [Fat Chance: Fructose 2.0](https://www.youtube.com/watch?v=ceFyF9px20Y)
+* [America's Professional Elite: Wealthy, Successful, and Miserable (NYT)](https://www.nytimes.com/interactive/2019/02/21/magazine/elite-professionals-jobs-happiness.html)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
