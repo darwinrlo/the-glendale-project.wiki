@@ -8,4 +8,4 @@
 * [This is America (Childish Gambino)](https://www.youtube.com/watch?v=VYOjWnS4cMY)
 
 ## Satire
-* [Unemployed, Miserable Man Still Remembers Teacher Who First Made Him Fall In Love With Writing](https://www.theonion.com/unemployed-miserable-man-still-remembers-teacher-who-f-1819576003)
+* [Unemployed, Miserable Man Still Remembers Teacher Who First Made Him Fall In Love With Writing (The Onion)](https://www.theonion.com/unemployed-miserable-man-still-remembers-teacher-who-f-1819576003)
