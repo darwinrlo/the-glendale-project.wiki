@@ -46,6 +46,7 @@
 * [Fat Chance: Fructose 2.0](https://www.youtube.com/watch?v=ceFyF9px20Y)
 * [America's Professional Elite: Wealthy, Successful, and Miserable (NYT)](https://www.nytimes.com/interactive/2019/02/21/magazine/elite-professionals-jobs-happiness.html)
 * [How Steve Jobs undercut Silicon Valley's greatest asset: engineers (Inc)](https://www.inc.com/jeremy-quittner/silicon-valley-wage-collusion-class-action.html)
+* [Conditions for perfect competition (Wikipedia)](https://en.wikipedia.org/wiki/Perfect_competition#Idealizing_conditions_of_perfect_competition)
 
 ## Organizations
 * [Effective Altruism](https://www.effectivealtruism.org/)
