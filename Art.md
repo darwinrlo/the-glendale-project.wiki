@@ -6,6 +6,8 @@
 * [We Didn't Start the Fire (Billy Joel)](https://www.youtube.com/watch?v=eFTLKWw542g)
 * [Independent Woman (Destiny's Child)](https://www.youtube.com/watch?v=0lPQZni7I18)
 * [This is America (Childish Gambino)](https://www.youtube.com/watch?v=VYOjWnS4cMY)
+* [Numb (Linkin Park)](https://www.youtube.com/watch?v=kXYiU_JCYtU)
+* Blink-182 and country
 
 ## Satire
 * [Unemployed, Miserable Man Still Remembers Teacher Who First Made Him Fall In Love With Writing (The Onion)](https://www.theonion.com/unemployed-miserable-man-still-remembers-teacher-who-f-1819576003)
