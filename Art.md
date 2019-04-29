@@ -7,6 +7,7 @@
 * [Independent Woman (Destiny's Child)](https://www.youtube.com/watch?v=0lPQZni7I18)
 * [This is America (Childish Gambino)](https://www.youtube.com/watch?v=VYOjWnS4cMY)
 * [Numb (Linkin Park)](https://www.youtube.com/watch?v=kXYiU_JCYtU)
+* [Locked Away (R. City)](https://www.youtube.com/watch?v=6GUm5g8SG4o)
 * Blink-182 and country
 
 ## Satire
