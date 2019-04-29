@@ -9,6 +9,7 @@
 * [Numb (Linkin Park)](https://www.youtube.com/watch?v=kXYiU_JCYtU)
 * [Locked Away (R. City)](https://www.youtube.com/watch?v=6GUm5g8SG4o)
 * [Rockabye (Clean Bandit)](https://www.youtube.com/watch?v=papuvlVeZg8)
+* [For the First Time (The Script)](https://www.youtube.com/watch?v=CPEBN2dVNUY)
 * Blink-182 and country
 
 ## Satire
