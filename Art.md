@@ -8,6 +8,7 @@
 * [This is America (Childish Gambino)](https://www.youtube.com/watch?v=VYOjWnS4cMY)
 * [Numb (Linkin Park)](https://www.youtube.com/watch?v=kXYiU_JCYtU)
 * [Locked Away (R. City)](https://www.youtube.com/watch?v=6GUm5g8SG4o)
+* [Rockabye (Clean Bandit)](https://www.youtube.com/watch?v=papuvlVeZg8)
 * Blink-182 and country
 
 ## Satire
