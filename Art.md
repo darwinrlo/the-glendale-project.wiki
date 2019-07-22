@@ -10,6 +10,8 @@
 * [Locked Away (R. City)](https://www.youtube.com/watch?v=6GUm5g8SG4o)
 * [Rockabye (Clean Bandit)](https://www.youtube.com/watch?v=papuvlVeZg8)
 * [For the First Time (The Script)](https://www.youtube.com/watch?v=CPEBN2dVNUY)
+* [You Can't Always Get What You Want (The Rolling Stones)] (https://genius.com/The-rolling-stones-you-cant-always-get-what-you-want-lyrics)
+* [With a Little Help From My Friends (The Beatles)](https://genius.com/The-beatles-with-a-little-help-from-my-friends-lyrics)
 * Blink-182 and country
 
 ## Satire
