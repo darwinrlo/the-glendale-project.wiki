@@ -60,3 +60,6 @@
 * [Power Line](https://www.powerlineblog.com/)
 * [The American Spectator](https://spectator.org/)
 * [Quillette](https://quillette.com/)
+
+## News
+* [In Trump's first two years, border deaths declined (National Review)](https://www.nationalreview.com/corner/in-trumps-first-two-years-border-deaths-declined)
