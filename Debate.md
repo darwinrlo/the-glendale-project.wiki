@@ -1,0 +1,3 @@
+* One form of "argument" is simply making an assertion strongly and repeatedly, even though the aforesaid assertion is unsupported. He may even say, This is a fact -- when it's not. 
+  * That assertion is unsupported. Simply saying it strongly and repeatedly does not give support to an unsupported assertion.
+  * No amount of calling something a fact will make a non-fact a fact. If it's directly observable, either using our senses or trustworthy instruments, then it's a fact. Otherwise, it's a conjecture.
