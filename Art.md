@@ -13,6 +13,7 @@
 * [You Can't Always Get What You Want (The Rolling Stones)](https://genius.com/The-rolling-stones-you-cant-always-get-what-you-want-lyrics)
 * [With a Little Help From My Friends (The Beatles)](https://genius.com/The-beatles-with-a-little-help-from-my-friends-lyrics)
 * Blink-182 and country
+* [I'll Make a Man Out of You (Mulan Soundtrack)](https://www.youtube.com/watch?v=TVcLIfSC4OE)
 
 ## Satire
 * [Unemployed, Miserable Man Still Remembers Teacher Who First Made Him Fall In Love With Writing (The Onion)](https://www.theonion.com/unemployed-miserable-man-still-remembers-teacher-who-f-1819576003)
