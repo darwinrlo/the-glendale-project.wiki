@@ -49,6 +49,7 @@
 * [Conditions for perfect competition (Wikipedia)](https://en.wikipedia.org/wiki/Perfect_competition#Idealizing_conditions_of_perfect_competition)
 
 ## Organizations
+* [Stanford Crowdsourced Democracy Team](http://voxpopuli.stanford.edu/)
 * [Effective Altruism](https://www.effectivealtruism.org/)
 * [Center for Applied Rationality](http://www.rationality.org/)
 * [Copenhagen Consensus Center](https://www.copenhagenconsensus.com/)
